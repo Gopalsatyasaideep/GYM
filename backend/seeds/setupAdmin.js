@@ -36,9 +36,9 @@ const RawUser = mongoose.models.RawUser || mongoose.model('RawUser', UserSchema,
 /* â”€â”€ staff definitions â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 const STAFF = [
   {
-    firstName : 'Equinoxx',
-    lastName  : 'Sharma',
-    email     : 'admin@equinoxx.com',
+    firstName : 'Gopal',
+    lastName  : 'Satyasaideep',
+    email     : 'gopalsatyasaideep@gmail.com',
     phone     : '9000000001',
     role      : 'SuperAdmin',
     password  : 'Admin@2026',

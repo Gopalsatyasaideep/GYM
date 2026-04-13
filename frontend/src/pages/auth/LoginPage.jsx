@@ -1,4 +1,4 @@
-﻿import { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Box, Grid, TextField, Button, Typography, Alert,
@@ -81,7 +81,8 @@ export default function LoginPage() {
         navigate(result.user.role === 'Member' ? '/client' : '/admin');
       }
     } catch (err) {
-      const msg = err.response?.data?.error || 'Login failed. Check your credentials.';
+      const errorData = err.response?.data?.error;
+      const msg = typeof errorData === 'string' ? errorData : (errorData?.message || 'Login failed. Check your credentials.');
       setError(msg);
     } finally {
       setLoading(false);
