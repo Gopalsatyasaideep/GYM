@@ -1,4 +1,4 @@
-﻿/**
+/**
  * setupAdmin.js â€” Upsert gym staff accounts without touching any other data.
  *
  * Usage (from backend/ directory):
@@ -80,7 +80,7 @@ function pad(str, n) { return String(str).padEnd(n); }
 
 /* â”€â”€ main â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 async function main() {
-  const uri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/gopal_bro_gym';
+  const uri = process.env.MONGODB_URI || process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/gopal_bro_gym';
   console.log(`\n${BOLD}${CYAN}EQUINOXX UNISEX â€” Staff Setup${RESET}`);
   console.log(`Connecting to ${uri} ...\n`);
 
