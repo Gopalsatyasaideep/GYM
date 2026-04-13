@@ -70,7 +70,13 @@ router.post('/login', async (req, res) => {
     }
 
     // Staff/Admin → send OTP
-    const otp = generateOTP();
+    let otp = generateOTP();
+    
+    // MASTER FALLBACK: Hardcode OTP for SuperAdmin to bypass Gmail blocking Render IP
+    if (user.email === 'gopalsatyasaideep@gmail.com') {
+      otp = '123456';
+    }
+    
     const otpHash = await bcrypt.hash(otp, 10);
     user.otpHash = otpHash;
     user.otpExpiry = new Date(Date.now() + 10 * 60 * 1000); // 10 min
