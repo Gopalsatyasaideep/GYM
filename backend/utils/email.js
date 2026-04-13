@@ -6,8 +6,8 @@ const EMAIL_FROM = process.env.EMAIL_FROM_NAME || 'EQUINOXX';
 
 const transporter = nodemailer.createTransport({
   host: 'smtp.gmail.com',
-  port: 465,
-  secure: true,
+  port: 587,
+  secure: false,
   auth: {
     user: EMAIL_USER,
     pass: EMAIL_PASS,

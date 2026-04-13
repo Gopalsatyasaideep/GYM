@@ -74,6 +74,9 @@ router.post('/login', async (req, res) => {
     const otpHash = await bcrypt.hash(otp, 10);
     user.otpHash = otpHash;
     user.otpExpiry = new Date(Date.now() + 10 * 60 * 1000); // 10 min
+    
+    // SAFETY FALLBACK: Log the OTP to the Render console in case emails fail to send
+    console.log(`[AUTH] Login OTP requested for ${user.email} -> ${otp}`);
     user.loginAttempts = 0;
     user.lockUntil = undefined;
     await user.save();
