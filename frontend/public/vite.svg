@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#181824" stroke="#7851A9" stroke-width="3"/>
+  <text x="50" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="20" fill="#7851A9">GBG</text>
+  <text x="50" y="55" text-anchor="middle" font-family="Inter, sans-serif" font-weight="400" font-size="8" fill="#E0E0E0">FITNESS</text>
+  <path d="M25 65 L35 65 L35 62 L40 62 L40 65 L60 65 L60 62 L65 62 L65 65 L75 65" stroke="#7851A9" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
